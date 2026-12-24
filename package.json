@@ -1,0 +1,31 @@
+{
+  "name": "otterlight",
+  "description": "Otterlight Dental Studio, a fictional eleven-person dental studio on Alder Street in Burlington, Vermont, selling calm general, restorative and kids' care, written treatment plans with every price on them, and four membership plans for patients without insurance (Little Otters, Everyday, Gum Care, Household). The site is soft and unclinical: warm enamel and sea-foam grounds, deep tide green, apricot pebble shapes that breathe on a slow cycle, and a readable treatment plan where a stock clinic would put a smiling photo.",
+  "version": "0.1.0",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "author": {
+    "name": "Dreamr",
+    "email": "support@dreamrdesign.com",
+    "url": "https://dreamrdesign.com"
+  },
+  "keywords": [
+    "ghost-theme"
+  ],
+  "engines": {
+    "ghost": ">=6.0.0"
+  },
+  "config": {
+    "posts_per_page": 6,
+    "card_assets": true,
+    "custom": {
+      "chatsy_agent_id": {
+        "type": "text",
+        "default": ""
+      },
+      "slapform_form_id": {
+        "type": "text",
+        "default": ""
+      }
+    }
+  }
+}

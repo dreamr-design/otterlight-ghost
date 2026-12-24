@@ -1,0 +1,33 @@
+{{!< default}}
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">The journal</p>
+      <h1>Notes from the chair, <span class="hl">in plain words.</span></h1>
+      <p class="lede">Short, honest answers to the questions patients ask us most, written by the people in the room. Never a sales pitch.</p>
+    </div>
+  </section>
+
+  <section class="section no-top" aria-label="Latest posts">
+    <div class="wrap">
+      <div class="post-list">
+        {{#foreach posts}}
+          <article class="post-card reveal">
+            <img class="post-card__img" src="{{img_url feature_image}}" alt="{{feature_image_alt}}" width="1200" height="750" loading="lazy">
+            <div class="post-card__body">
+              <p class="post-card__meta"><span class="chip">From the chair</span></p>
+              <h2><a href="{{url}}">{{title}}</a></h2>
+              <p class="post-card__excerpt">{{excerpt}}</p>
+              <p class="post-card__by"><span class="avatar avatar--apricot" aria-hidden="true">OL</span><span><b>The Otterlight team</b>{{date format="MMMM D, YYYY"}}</span></p>
+            </div>
+          </article>
+        {{/foreach}}
+      </div>
+
+      <nav class="pagination" aria-label="Blog pages">
+        {{#if pagination.prev}}<a class="pagination__step" href="{{page_url "prev"}}">&larr; Newer</a>{{/if}}
+        {{#if pagination.next}}<a class="pagination__step" href="{{page_url "next"}}">Older &rarr;</a>{{/if}}
+      </nav>
+    </div>
+  </section>
+</main>
