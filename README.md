@@ -35,9 +35,9 @@ Zip the theme folder from inside it:
 zip -r ../otterlight.zip . -x '.git/*'
 ```
 
-In Ghost Admin, open Settings, Design, Change theme, upload `otterlight.zip` and activate it. Then upload `routes.yaml` in Settings, Labs, Routes, so the blog lists at `/blog/` and the home page stays the theme's.
+In Ghost Admin, open Settings, Theme, choose Change theme, then Upload theme, pick `otterlight.zip` and activate it. Then upload `routes.yaml` in Settings, Labs, Routes, so the blog lists at `/blog/` and the home page stays the theme's.
 
-Create one page per slug in Pages: `pricing`, `about`, `contact`. Each page wears its `page-<slug>.hbs` template; its title and meta description fill the page's own. Every service setting sits in Settings, Design, Theme settings. Write posts as usual: `index.hbs` lists them 6 a page and `post.hbs` shows one, each with the feature image and the alt text you give it.
+Create one page per slug in Pages: `pricing`, `about`, `contact`. Each page wears its `page-<slug>.hbs` template; its title and meta description fill the page's own. Every service setting sits in Settings, Design & branding, Customize, on the Theme tab. Write posts as usual: `index.hbs` lists them 6 a page and `post.hbs` shows one, each with the feature image and the alt text you give it.
 
 To check the theme against Ghost's rules, run gscan from the folder:
 
@@ -81,7 +81,7 @@ Set `slapform_form_id` and every form on the site (contact) delivers to your inb
 
 ## Design DNA
 
-[DESIGN.md](DESIGN.md) describes the palette, type, spacing and signature moves so a designer or an AI assistant can extend the site in the same voice.
+[DESIGN.md](DESIGN.md) describes the palette, type, spacing and signature moves so a designer or an AI assistant can extend the site in the same voice. An AI agent that reads `AGENTS.md` finds `DESIGN.md` by itself.
 
 ## Fonts
 
